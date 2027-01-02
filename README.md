@@ -1,1 +1,1 @@
-# CPP-lab-tasks
+# C++-lab-tasks
